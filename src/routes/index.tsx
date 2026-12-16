@@ -24,7 +24,7 @@ const services = [
 ];
 
 const gallery = [
-  "https://images.unsplash.com/photo-1521590832167-7bcbafa6381f?auto=format&fit=crop&w=900&q=85",
+  "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=85",
   "https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=85",
   "https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=900&q=85",
   "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=900&q=85",
