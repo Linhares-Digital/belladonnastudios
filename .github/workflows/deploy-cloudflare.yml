@@ -44,3 +44,17 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: bunx wrangler deploy
+      - name: Verify deployed site
+        run: |
+          set -euo pipefail
+          URL="https://bella-donna-studio.yurilinharespz.workers.dev/"
+          for attempt in 1 2 3 4 5 6; do
+            STATUS="$(curl -sS -o /dev/null -w '%{http_code}' "$URL" || true)"
+            if [ "$STATUS" = "200" ]; then
+              echo "Bella Donna Studio is serving its production page."
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::Bella Donna Studio did not return HTTP 200."
+          exit 1
