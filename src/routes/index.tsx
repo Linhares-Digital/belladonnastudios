@@ -39,8 +39,8 @@ function Index() {
   function submitBooking(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const details = Array.from(new FormData(event.currentTarget).entries())
-      .map(([key, value]) => `${key}: ${String(value)}`).join("\\n");
-    const message = `Olá, Bella Donna Studio! Gostaria de solicitar um horário.\\n${details}`;
+      .map(([key, value]) => `${key}: ${String(value)}`).join("\n");
+    const message = `Olá, Bella Donna Studio! Gostaria de solicitar um horário.\n${details}`;
     window.open(`https://wa.me/5562994897943?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
     setNotice(true);
   }
