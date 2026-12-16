@@ -137,7 +137,7 @@ function Index() {
             <div className="form-row"><label>Data desejada<input required type="date" min={new Date().toISOString().split("T")[0]} /></label><label>Período preferido<select defaultValue=""><option value="" disabled>Selecione</option><option>Manhã</option><option>Tarde</option><option>Qualquer horário</option></select></label></div>
             <button className="button button-dark form-submit" type="submit">Enviar solicitação <ArrowRight size={16} /></button>
             <small className="form-disclaimer"><Clock3 size={13} /> O horário só será confirmado após validação da equipe.</small>
-          </form></> : <div className="booking-notice"><span className="notice-icon"><Check size={26} /></span><h2>Quase lá!</h2><p>O formulário está pronto, mas o recebimento e a confirmação de solicitações ainda precisam ser conectados ao sistema de atendimento do studio.</p><button className="button button-dark" onClick={() => setBookingOpen(false)}>Entendi <Check size={16} /></button></div>}
+          </form></> : <div className="booking-notice"><span className="notice-icon"><Check size={26} /></span><h2>Quase lá!</h2><p>Seu aplicativo de mensagens foi aberto com os dados preenchidos. Envie a mensagem para a equipe Bella Donna. A data e o horário serão confirmados diretamente pelo atendimento.</p><button className="button button-dark" onClick={() => setBookingOpen(false)}>Entendi <Check size={16} /></button></div>}
         </div>
       </div>}
       <a className="floating-book" href="#contato" aria-label="Ir para contato"><CalendarDays size={18} /><span>SEU MOMENTO</span></a>
